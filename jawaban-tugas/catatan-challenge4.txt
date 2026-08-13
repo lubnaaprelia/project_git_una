@@ -1,0 +1,1 @@
+Perbedaan: File profil.html yang dibuat di branch fitur-profil tidak terlihat saat kita berpindah ke branch main. Halini membuktikan bahwa pekerjaan di sebuah branch tidak akan mengganggu branch lain sebelum dilakukan proses merge.
