@@ -3,3 +3,5 @@
 2.keuntungannya adalah lebih aman. Kita bisa mencoba-coba membuat fitur baru di branch fitur-profil dulu. Jika sudah berhasil dan tidak ada error, baru kita gabungkan ke main dengan merge. Jadi project utama tetap stabil dan tidak rusak.
 
 3.sebaiknya membuat branch baru ketika kita ingin menambahkan fitur baru, memperbaiki bug, atau melakukan percobaan pada project. Contohnya saat membuat halaman profil.html saya membuat branch fitur-profil agar tidak langsung mengubah file di main.
+
+Dikerjakan oleh: Lubna Aprelia Azhar
